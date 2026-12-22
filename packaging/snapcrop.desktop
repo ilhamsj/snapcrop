@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=snapcrop Settings
+Comment=Choose how snapcrop takes screenshots
+Exec=snapcrop --settings
+Icon=snapcrop
+Terminal=false
+Categories=Utility;GTK;
+Keywords=screenshot;capture;crop;

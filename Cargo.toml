@@ -1,0 +1,21 @@
+[package]
+name = "snapcrop"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Instant X11 screenshots with automatic browser chrome cropping"
+license = "MIT"
+repository = "https://github.com/ilhamsj/snapcrop"
+publish = false
+
+[dependencies]
+gtk = "0.19"
+png = "0.18"
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+x11rb = { version = "0.14", features = ["cursor"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
